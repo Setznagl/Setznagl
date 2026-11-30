@@ -339,17 +339,17 @@
       <a href="Assets/Certificates/Digital%20Inovation%20One/Linux%20Fundamentals%202025/certificate.png">View certificate ↗</a>
     </td>
     <td width="20%" valign="top">
-      <a href="#">
-        <img height="20%" alt="" src="Assets/Icons/hexagon-svgrepo-com.svg">
+      <a href="Assets/Certificates/Digital%20Inovation%20One/Bootcamp%20Python%20Fundamentals/certificate.pdf">
+        <img height="90" alt="Python Fundamentals Bootcamp" src="Assets/Certificates/Digital%20Inovation%20One/Bootcamp%20Python%20Fundamentals/cover.svg">
       </a>
       <br>
-      <strong></strong>
+      <strong>Python Fundamentals Bootcamp</strong>
       <br>
-      <sub></sub>
+      <sub>Python language fundamentals</sub>
       <br><br>
-      <code>Training</code>
+      <code>Python</code>
       <br><br>
-      <!-- <a href="Assets/Certificates/Other%20Sources/avanti-2026.pdf">View certificate ↗</a> -->
+      <a href="Assets/Certificates/Digital%20Inovation%20One/Bootcamp%20Python%20Fundamentals/certificate.pdf">View certificate ↗</a>
     </td>
     <td width="20%" valign="top">
       <a href="#">
